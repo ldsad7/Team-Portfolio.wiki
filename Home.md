@@ -2,7 +2,7 @@
 
 ![Команда](https://github.com/ldsad7/Team-Portfolio/blob/master/TeamMates.jpg)
 
-## В нашей команде 3 человека:
+## В нашей команде 4 человека:
 ### Артём Кабанёк
 * Team Leader
 * Студент [Школы 21 от Сбербанка](https://21-school.ru/)
