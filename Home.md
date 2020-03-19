@@ -26,4 +26,12 @@
 * Победитель хакатона [Hack&Change](https://1.changellenge.com/hacknchange) (Web трек)
 * [github](https://github.com/ldsad7)
 
+### Таалайбеков Ханторо
+* Frontend-разработчик
+* Студент [Школы 21 от Сбербанка](https://21-school.ru/)
+* Программирует на JS (CSS, HTML, ...)
+* Победитель хакатона [travel-hack](https://travelhack.moscow/)
+* Призёр хакатона [Hack.Genesis](https://pgenesis.ru/hackgenesis) (трек от "Химрар")
+* Примеры работ: https://iamjustkhan.github.io/
+
 ## Участвовали во многих хакатонах, есть большой опыт в реализации бизнес-решений.
